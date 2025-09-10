@@ -4,8 +4,8 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
-import Index from "./page/Index";
-import NotFound from "./page/NotFound";
+import Index from "./page/index";
+import NotFound from "./page/notFound";
 
 const queryClient = new QueryClient();
 

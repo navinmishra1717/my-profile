@@ -15,17 +15,17 @@ const HeroSection = () => {
           <div className="space-y-8 animate-slide-up">
             <div className="space-y-4">
               <h1 className="text-4xl md:text-6xl font-bold leading-tight">
-                Hello! I'm <span className="text-primary">Hassan RJ</span>
+                Hello! I'm <span className="text-primary">Navin Mishra</span>
               </h1>
               <p className="text-xl md:text-2xl text-muted-foreground">
-                Full Stack & AI Developer
+                Full Stack Developer
               </p>
             </div>
 
             <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-              I build exceptional digital experiences for the web and develop AI
-              applications. Currently studying at GIAIC, specializing in modern
-              web technologies and artificial intelligence.
+              I build exceptional applications that solve real-world problems
+              using modern technologies and AI. Let's create something amazing
+              together!
             </p>
 
             <div className="flex items-center space-x-4">
@@ -62,7 +62,7 @@ const HeroSection = () => {
               <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-soft animate-float">
                 <img
                   src={profileImage}
-                  alt="Hassan RJ - Full Stack & AI Developer"
+                  alt="Navin Mishra - Full Stack & AI Developer"
                   className="w-full h-full object-cover"
                 />
               </div>

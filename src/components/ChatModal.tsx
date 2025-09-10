@@ -26,7 +26,7 @@ const ChatModal = ({ isOpen, onClose }: ChatModalProps) => {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "1",
-      text: "Hello! I'm Hassan's AI assistant. How can I help you today?",
+      text: "Hello! I'm navin's AI assistant. How can I help you today?",
       sender: "bot",
       timestamp: new Date(),
     },
@@ -66,7 +66,7 @@ const ChatModal = ({ isOpen, onClose }: ChatModalProps) => {
       input.includes("email") ||
       input.includes("reach")
     ) {
-      return "You can reach Hassan at hassan@example.com or through the contact form on this website. He typically responds within 24 hours!";
+      return "You can reach navin at navinmishra1717@gmail.com or through the contact form on this website. He typically responds within 24 hours!";
     }
 
     if (
@@ -74,7 +74,7 @@ const ChatModal = ({ isOpen, onClose }: ChatModalProps) => {
       input.includes("work") ||
       input.includes("hire")
     ) {
-      return "Hassan is available for freelance projects! He specializes in React, Next.js, TypeScript, and AI development. Feel free to discuss your project requirements through the contact form.";
+      return "navin is available for freelance projects! He specializes in React, Next.js, TypeScript, and AI development. Feel free to discuss your project requirements through the contact form.";
     }
 
     if (
@@ -82,14 +82,14 @@ const ChatModal = ({ isOpen, onClose }: ChatModalProps) => {
       input.includes("technology") ||
       input.includes("tech")
     ) {
-      return "Hassan is proficient in React, Next.js, TypeScript, Python, AI Development, Node.js, MongoDB, PostgreSQL, and Tailwind CSS. Check out the skills section for detailed proficiency levels!";
+      return "navin is proficient in React, Next.js, TypeScript, Python, AI Development, Node.js, MongoDB, PostgreSQL, and Tailwind CSS. Check out the skills section for detailed proficiency levels!";
     }
 
     if (input.includes("experience") || input.includes("background")) {
-      return "Hassan is currently a Leader Student at GIAIC, specializing in AI and computing. He has experience in full-stack development and has worked on various projects including resume builders, blog platforms, and AI assistants.";
+      return "navin is currently a Leader Student at GIAIC, specializing in AI and computing. He has experience in full-stack development and has worked on various projects including resume builders, blog platforms, and AI assistants.";
     }
 
-    return "Thanks for your message! For detailed inquiries, please use the contact form below. Hassan will get back to you personally with a comprehensive response.";
+    return "Thanks for your message! For detailed inquiries, please use the contact form below. navin will get back to you personally with a comprehensive response.";
   };
 
   const handleKeyPress = (e: React.KeyboardEvent) => {
@@ -106,7 +106,7 @@ const ChatModal = ({ isOpen, onClose }: ChatModalProps) => {
             <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
               <Bot className="w-4 h-4 text-primary-foreground" />
             </div>
-            <span>Chat with Hassan</span>
+            <span>Chat with navin</span>
           </DialogTitle>
         </DialogHeader>
 

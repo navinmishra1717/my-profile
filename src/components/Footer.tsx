@@ -10,8 +10,8 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8 items-center">
           <div className="text-center md:text-left">
             <div className="text-2xl font-bold mb-2">
-              <span className="text-foreground">hassan</span>
-              <span className="text-primary">rj</span>
+              <span className="text-foreground">navin</span>
+              <span className="text-primary">mishra</span>
               <span className="text-foreground">.com</span>
             </div>
             <p className="text-muted-foreground">Full Stack & AI Developer</p>
@@ -51,7 +51,7 @@ const Footer = () => {
             <p className="text-muted-foreground flex items-center justify-center md:justify-end space-x-1">
               <span>© {currentYear} Made with</span>
               <Heart className="w-4 h-4 text-red-500 fill-current" />
-              <span>by Hassan RJ</span>
+              <span>by Navin Mishra</span>
             </p>
           </div>
         </div>

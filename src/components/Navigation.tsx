@@ -43,9 +43,9 @@ const Navigation = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="text-2xl font-bold">
-            <span className="text-foreground">hassan</span>
-            <span className="text-primary">rj</span>
-            <span className="text-foreground">.com</span>
+            <span className="text-foreground">navin</span>
+            <span className="text-muted-foreground"> </span>
+            <span className="text-primary">mishra</span>
           </div>
 
           {/* Desktop Navigation */}

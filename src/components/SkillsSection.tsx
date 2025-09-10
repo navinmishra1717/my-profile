@@ -2,18 +2,15 @@ import { Progress } from "@/components/ui/progress";
 
 const SkillsSection = () => {
   const skills = [
-    { name: "HTML/CSS", level: 95 },
     { name: "JavaScript", level: 90 },
-    { name: "TypeScript", level: 85 },
+    { name: "TypeScript", level: 80 },
+    { name: "Node.js", level: 95 },
+    { name: "Express", level: 90 },
+    { name: "HTML/CSS", level: 75 },
     { name: "React", level: 90 },
-    { name: "Next.js", level: 85 },
-    { name: "Python", level: 75 },
-    { name: "AI Development", level: 70 },
-    { name: "Node.js", level: 80 },
-    { name: "Express", level: 85 },
-    { name: "MongoDB", level: 80 },
+    { name: "Next.js", level: 75 },
+    { name: "MongoDB", level: 90 },
     { name: "PostgreSQL", level: 75 },
-    { name: "Tailwind CSS", level: 90 },
   ];
 
   return (
@@ -36,7 +33,7 @@ const SkillsSection = () => {
                     {skill.name}
                   </h3>
                   <span className="text-sm text-muted-foreground">
-                    {skill.level}%
+                    {skill.level}
                   </span>
                 </div>
                 <Progress value={skill.level} className="h-2" />
