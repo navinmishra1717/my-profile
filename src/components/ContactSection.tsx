@@ -78,7 +78,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground">Phone</h4>
-                    <p className="text-muted-foreground">+92 xxx xxx xxxx</p>
+                    <p className="text-muted-foreground">+977 xxx xxx xxxx</p>
                   </div>
                 </div>
 
@@ -88,7 +88,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground">Location</h4>
-                    <p className="text-muted-foreground">Karachi, Pakistan</p>
+                    <p className="text-muted-foreground">Kathmandu, Nepal</p>
                   </div>
                 </div>
               </div>

@@ -3,9 +3,9 @@ import { Globe } from "lucide-react";
 
 const LanguagesSection = () => {
   const languages = [
-    { name: "Urdu", level: 100, proficiency: "Native" },
+    { name: "Nepali", level: 100, proficiency: "Native" },
     { name: "English", level: 90, proficiency: "Fluent" },
-    { name: "Hindi", level: 80, proficiency: "Professional" },
+    { name: "Hindi", level: 90, proficiency: "Professional" },
   ];
 
   return (

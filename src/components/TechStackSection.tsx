@@ -1,17 +1,17 @@
 const TechStackSection = () => {
   const techStack = [
-    { name: "Next.js", icon: "⚡" },
-    { name: "React", icon: "⚛️" },
-    { name: "TypeScript", icon: "📘" },
-    { name: "Tailwind CSS", icon: "🎨" },
-    { name: "Python", icon: "🐍" },
     { name: "Node.js", icon: "🟢" },
+    { name: "NestJS", icon: "🟠" },
+    { name: "React", icon: "⚛️" },
+    { name: "Next.js", icon: "⚡" },
+    { name: "TypeScript", icon: "📘" },
     { name: "MongoDB", icon: "🍃" },
     { name: "PostgreSQL", icon: "🐘" },
     { name: "Git", icon: "📦" },
-    { name: "VS Code", icon: "💻" },
-    { name: "Vercel", icon: "▲" },
-    { name: "Figma", icon: "🎭" },
+    { name: "Docker", icon: "🐳" },
+    { name: "GraphQL", icon: "" },
+    { name: "REST APIs", icon: "🌐" },
+    { name: "AWS", icon: "☁️" },
   ];
 
   return (

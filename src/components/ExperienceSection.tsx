@@ -6,7 +6,7 @@ const ExperienceSection = () => {
       title: "Leader Student",
       company: "GIAIC (Governor Initiative AI & Computing)",
       period: "September 2024 - Present",
-      location: "Karachi, Pakistan",
+      location: "Kathmandu, Nepal",
       description:
         "Promoted to Leader Student based on exceptional performance and contributions. Mentoring fellow students, helping with complex coding problems, and mastering Python and AI development in Quarter 3.",
     },
@@ -22,7 +22,7 @@ const ExperienceSection = () => {
       title: "Frontend Developer",
       company: "Various Projects",
       period: "June 2022 - December 2022",
-      location: "Karachi, Pakistan",
+      location: "Kathmandu, Nepal",
       description:
         "Started my journey in web development, focusing on HTML, CSS, JavaScript, and React. Built responsive websites and learned the fundamentals of modern web development.",
     },

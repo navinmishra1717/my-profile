@@ -11,6 +11,9 @@ const SkillsSection = () => {
     { name: "Next.js", level: 75 },
     { name: "MongoDB", level: 90 },
     { name: "PostgreSQL", level: 75 },
+    { name: "GraphQL", level: 85 },
+    { name: "REST APIs", level: 95 },
+    { name: "Docker", level: 80 },
   ];
 
   return (
