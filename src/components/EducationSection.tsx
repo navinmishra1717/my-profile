@@ -3,20 +3,12 @@ import { GraduationCap, Calendar } from "lucide-react";
 const EducationSection = () => {
   const education = [
     {
-      degree: "Artificial Intelligence & Computing",
-      institution: "GIAIC (Governor Initiative)",
-      period: "2024 - Present",
-      status: "Currently in Quarter 3",
-      description:
-        "Comprehensive program covering AI development, Python programming, and modern computing technologies. Focus on practical AI applications and machine learning.",
-    },
-    {
-      degree: "Full Stack Web Development",
-      institution: "Self-taught & Online Courses",
-      period: "2022 - 2024",
+      degree: "Electronics and Communication Engineering (B.E.)",
+      institution: "IOE, Thapathali Campus, Tribhuvan University",
+      period: "2014 - 2018",
       status: "Completed",
       description:
-        "Intensive learning in modern web technologies including React, Next.js, TypeScript, Node.js, and database management.",
+        "Completed minor and major project in <strong>Advance Home Solution</strong> using raspberry pi, and nodejs which included home appliances control, and security system.",
     },
   ];
 
@@ -60,7 +52,9 @@ const EducationSection = () => {
                       </div>
                     </div>
                     <p className="text-muted-foreground leading-relaxed">
-                      {edu.description}
+                      <span
+                        dangerouslySetInnerHTML={{ __html: edu.description }}
+                      />
                     </p>
                   </div>
                 </div>

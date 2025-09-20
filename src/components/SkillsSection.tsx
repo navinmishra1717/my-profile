@@ -14,6 +14,8 @@ const SkillsSection = () => {
     { name: "GraphQL", level: 85 },
     { name: "REST APIs", level: 95 },
     { name: "Docker", level: 80 },
+    { name: "AWS", level: 75 },
+    { name: "Git", level: 90 },
   ];
 
   return (

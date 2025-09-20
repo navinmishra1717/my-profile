@@ -3,28 +3,38 @@ import { Calendar, MapPin } from "lucide-react";
 const ExperienceSection = () => {
   const experiences = [
     {
-      title: "Leader Student",
-      company: "GIAIC (Governor Initiative AI & Computing)",
-      period: "September 2024 - Present",
-      location: "Kathmandu, Nepal",
-      description:
-        "Promoted to Leader Student based on exceptional performance and contributions. Mentoring fellow students, helping with complex coding problems, and mastering Python and AI development in Quarter 3.",
+      title: "Software Engineer",
+      company: "Ebpearls",
+      period: "June 2022 - Present",
+      location: "Lalitpur, Nepal",
+      description: [
+        "Developed and maintained applications using nestjs, nodejs, typescript, graphql, mongodb and reactjs. Optimized existing codes to increase software performance and scalability.",
+        "Mentored junior developers as a project lead and conducted code reviews to ensure code quality and best practices.",
+        "Worked closely with senior developers and solution aechitects to design and implement complex features and functionalities with a focus on performance, scalability, and maintainability.",
+        "Involved in product team of the company and built theme project to help developers for better development efficiency.",
+      ],
     },
     {
-      title: "Full Stack Developer",
-      company: "Freelance",
-      period: "January 2023 - Present",
-      location: "Remote",
-      description:
-        "Developing modern web applications using React, Next.js, and TypeScript. Building AI-powered solutions and helping clients bring their digital ideas to life.",
+      title: "Software Engineer",
+      company: "Coding Mountain",
+      period: "February 2021 - May 2022",
+      location: "Lalitpur, Nepal",
+      description: [
+        "Developed and maintained backend projects using nodejs, typescript, postgres and mongodb and frontend application using stacks like nextjs, reactjs that stayed up with challenging technology.",
+        "Collaborated with cross-functional teams to define, design, and ship new features.",
+        "Implemented robust RESTful APIs and ensured high performance and responsiveness to requests from the front-end.",
+        "Implemented unit testing to determine software effectiveness and mend broken links or glitches in the system.",
+      ],
     },
     {
-      title: "Frontend Developer",
-      company: "Various Projects",
-      period: "June 2022 - December 2022",
-      location: "Kathmandu, Nepal",
-      description:
-        "Started my journey in web development, focusing on HTML, CSS, JavaScript, and React. Built responsive websites and learned the fundamentals of modern web development.",
+      title: "Associate Software Engineer",
+      company: "Waft Technology",
+      period: "November 2018 - December 2020",
+      location: "Lalitpur, Nepal",
+      description: [
+        "Built maintainable backend code in nodejs, express and REST API using mongodb as database that served data to the javascript front-end(React) based on user requirement.",
+        'Developed internal open source project using MERN stack technology to help developers build their small to large scale applications: <a href="https://waftengine.org/" target="_blank"">https://waftengine.org</a>.',
+      ],
     },
   ];
 
@@ -67,7 +77,11 @@ const ExperienceSection = () => {
                       </div>
                     </div>
                     <p className="text-muted-foreground leading-relaxed">
-                      {exp.description}
+                      {exp.description.map((desc, index) => (
+                        <ul key={index} className="list-disc pl-4">
+                          <li dangerouslySetInnerHTML={{ __html: desc }} />
+                        </ul>
+                      ))}
                     </p>
                   </div>
                 </div>

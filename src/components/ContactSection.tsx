@@ -1,9 +1,10 @@
 import { useState } from "react";
+import emailjs from "@emailjs/browser";
+import { Mail, Phone, MapPin, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({
@@ -15,12 +16,39 @@ const ContactSection = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Here you would typically send the form data to your backend
-    toast({
-      title: "Message sent!",
-      description: "Thank you for your message. I'll get back to you soon!",
-    });
-    setFormData({ name: "", email: "", message: "" });
+    emailjs
+      .send(
+        "service_9ongtfw",
+        "template_3m1vvai",
+        {
+          title: "New Contact Message",
+          name: formData.name,
+          message: formData.message,
+          email: formData.email,
+        },
+        {
+          publicKey: "XAV-bN6DdSWOFjbAZ",
+        },
+      )
+      .then(
+        (result) => {
+          console.log(result.text);
+          toast({
+            title: "Message sent!",
+            description:
+              "Thank you for your message. I'll get back to you soon!",
+          });
+          setFormData({ name: "", email: "", message: "" });
+        },
+        (error) => {
+          console.log(error.text);
+          toast({
+            title: "Error",
+            description:
+              "Something went wrong. Please try again later or contact me directly at navinmishra1717@gmail.com",
+          });
+        },
+      );
   };
 
   const handleChange = (
@@ -54,8 +82,8 @@ const ContactSection = () => {
                 <p className="text-muted-foreground leading-relaxed">
                   I'm always open to discussing new opportunities, creative
                   ideas, or potential collaborations. Whether you're looking for
-                  a developer for your next project or just want to connect, I'd
-                  love to hear from you.
+                  a developer for your team or next project or just want to
+                  connect, I'd love to hear from you.
                 </p>
               </div>
 
@@ -148,7 +176,7 @@ const ContactSection = () => {
                     required
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Tell me about your project or just say hello!"
+                    placeholder="Tell me about your team, idea or just say hello!"
                     rows={5}
                     className="w-full"
                   />

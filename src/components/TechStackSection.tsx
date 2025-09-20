@@ -9,7 +9,7 @@ const TechStackSection = () => {
     { name: "PostgreSQL", icon: "🐘" },
     { name: "Git", icon: "📦" },
     { name: "Docker", icon: "🐳" },
-    { name: "GraphQL", icon: "" },
+    { name: "GraphQL", icon: "🔺" },
     { name: "REST APIs", icon: "🌐" },
     { name: "AWS", icon: "☁️" },
   ];
