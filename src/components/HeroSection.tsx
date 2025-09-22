@@ -9,7 +9,10 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-bg px-4 pt-20">
+    <section
+      id="hero"
+      className="min-h-screen flex items-center justify-center bg-gradient-bg px-4 pt-20"
+    >
       <div className="container mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8 animate-slide-up">

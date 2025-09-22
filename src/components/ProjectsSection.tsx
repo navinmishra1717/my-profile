@@ -4,40 +4,40 @@ import { ExternalLink, Github } from "lucide-react";
 const ProjectsSection = () => {
   const projects = [
     {
-      title: "Free Resume Builder",
+      title: "Kata Khane",
       description:
-        "Create professional resumes with customizable templates, instant preview, and free downloads.",
-      image: "🔧",
-      tags: ["Next.js", "Tailwind CSS", "MongoDB"],
-      demoLink: "#",
+        "A food hunting web application that allows users to explore from a variety of restaurants.",
+      image: "🍔",
+      tags: ["React.js", "Tailwind CSS", "TypeScript"],
+      demoLink: "https://navinmishra1717.github.io/kata-khane/",
+      codeLink: "https://github.com/navinmishra1717/kata-khane",
+    },
+    {
+      title: "Syllabus Checker",
+      description:
+        "A web application to help students and educators check and manage engineering syllabi efficiently.",
+      image: "📚",
+      tags: ["React.js", "Tailwind CSS", "TypeScript"],
+      demoLink: "https://navinmishra1717.github.io/syllabus-checker/",
+      codeLink: "https://github.com/navinmishra1717/syllabus-checker",
+    },
+    {
+      title: "Pogozo",
+      description:
+        "A practice management software for businesses offering appointments and classes bookings, marketing and payments.",
+      image: "📅",
+      tags: ["Nestjs", "Nextjs", "TypeScript", "MongoDB", "Stripe"],
+      demoLink: "https://pogozo.com/",
       codeLink: "#",
     },
     {
-      title: "Blogafay",
+      title: "Waft Engine",
       description:
-        "A full-stack blog website with admin controls for post management and an interactive comment system for readers.",
-      image: "📝",
-      tags: ["Next.js", "Tailwind CSS", "MongoDB"],
-      demoLink: "#",
-      codeLink: "#",
-    },
-    {
-      title: "AI Chat Assistant",
-      description:
-        "An intelligent chatbot powered by modern AI technologies for customer support and general assistance.",
-      image: "🤖",
-      tags: ["Python", "AI Development", "React"],
-      demoLink: "#",
-      codeLink: "#",
-    },
-    {
-      title: "E-commerce Platform",
-      description:
-        "Full-featured online store with payment integration, inventory management, and user authentication.",
+        "An open source platform for developers to create small to enterprise level MERN web applications.",
       image: "🛒",
-      tags: ["Next.js", "PostgreSQL", "Stripe"],
-      demoLink: "#",
-      codeLink: "#",
+      tags: ["Node.js", "React", "Redux", "MongoDB"],
+      demoLink: "http://waftengine.org/",
+      codeLink: "https://github.com/WaftTech/WaftEngine",
     },
   ];
 

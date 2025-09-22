@@ -42,7 +42,11 @@ const Navigation = () => {
     >
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          <div className="text-2xl font-bold">
+          <div
+            className="text-2xl font-bold"
+            style={{ fontFamily: "'Poppins', sans-serif", cursor: "pointer" }}
+            onClick={() => scrollToSection("#hero")}
+          >
             <span className="text-foreground">navin</span>
             <span className="text-muted-foreground"> </span>
             <span className="text-primary">mishra</span>
