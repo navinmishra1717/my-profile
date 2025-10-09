@@ -1,6 +1,7 @@
-import { Github, Linkedin, Twitter } from "lucide-react";
 import profileImage from "@/assets/profile.jpg";
 import { Button } from "@/components/ui/button";
+import LinkedinIcon from "./ui/linkedin";
+import GithubIcon from "./ui/github";
 
 const HeroSection = () => {
   const scrollToContact = () => {
@@ -40,20 +41,23 @@ const HeroSection = () => {
               >
                 Get In Touch
               </Button>
-              <div className="flex space-x-3">
+              <div className="flex space-x-6">
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="#" aria-label="GitHub">
-                    <Github className="h-5 w-5" />
+                  <a
+                    href="https://github.com/navinmishra1717"
+                    target="_blank"
+                    aria-label="GitHub"
+                  >
+                    <GithubIcon className="h-5 w-5" />
                   </a>
                 </Button>
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="#" aria-label="LinkedIn">
-                    <Linkedin className="h-5 w-5" />
-                  </a>
-                </Button>
-                <Button variant="ghost" size="icon" asChild>
-                  <a href="#" aria-label="Twitter">
-                    <Twitter className="h-5 w-5" />
+                  <a
+                    href="https://www.linkedin.com/in/navin-mishra-33785118a/"
+                    target="_blank"
+                    aria-label="LinkedIn"
+                  >
+                    <LinkedinIcon className="h-5 w-5" />
                   </a>
                 </Button>
               </div>

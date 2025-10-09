@@ -1,5 +1,6 @@
-import { Github, Linkedin, Twitter, Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import GithubIcon from "./ui/github";
+import LinkedinIcon from "./ui/linkedin";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -11,46 +12,36 @@ const Footer = () => {
           <div className="text-center md:text-left">
             <div className="text-2xl font-bold mb-2">
               <span className="text-foreground">navin</span>
+              <span className="text-muted-foreground"> </span>
               <span className="text-primary">mishra</span>
-              <span className="text-foreground">.com</span>
             </div>
-            <p className="text-muted-foreground">Full Stack & AI Developer</p>
+            <p className="text-muted-foreground">Full Stack Developer</p>
           </div>
 
-          <div className="flex justify-center space-x-4">
+          <div className="flex justify-center space-x-6">
             <Button variant="ghost" size="icon" asChild>
               <a
-                href="#"
+                href="https://github.com/navinmishra1717"
+                target="_blank"
                 aria-label="GitHub"
-                className="hover:text-primary transition-colors"
               >
-                <Github className="h-5 w-5" />
+                <GithubIcon className="h-5 w-5" />
               </a>
             </Button>
             <Button variant="ghost" size="icon" asChild>
               <a
-                href="#"
+                href="https://www.linkedin.com/in/navin-mishra-33785118a/"
+                target="_blank"
                 aria-label="LinkedIn"
-                className="hover:text-primary transition-colors"
               >
-                <Linkedin className="h-5 w-5" />
-              </a>
-            </Button>
-            <Button variant="ghost" size="icon" asChild>
-              <a
-                href="#"
-                aria-label="Twitter"
-                className="hover:text-primary transition-colors"
-              >
-                <Twitter className="h-5 w-5" />
+                <LinkedinIcon className="h-5 w-5" />
               </a>
             </Button>
           </div>
 
           <div className="text-center md:text-right">
             <p className="text-muted-foreground flex items-center justify-center md:justify-end space-x-1">
-              <span>© {currentYear} Made with</span>
-              <Heart className="w-4 h-4 text-red-500 fill-current" />
+              <span>© {currentYear}</span>
               <span>by Navin Mishra</span>
             </p>
           </div>
