@@ -1,3 +1,4 @@
+import { TypeAnimation } from "react-type-animation";
 import profileImage from "@/assets/profile.jpg";
 import { Button } from "@/components/ui/button";
 import LinkedinIcon from "./ui/linkedin";
@@ -19,10 +20,30 @@ const HeroSection = () => {
           <div className="space-y-8 animate-slide-up">
             <div className="space-y-4">
               <h1 className="text-4xl md:text-6xl font-bold leading-tight">
-                Hello! I'm <span className="text-primary">Navin Mishra</span>
+                Hello! I'm{" "}
+                <TypeAnimation
+                  sequence={[
+                    500,
+                    "Navin Mishra",
+                    2500, // Wait 2 seconds
+                  ]}
+                  wrapper="span"
+                  speed={65}
+                  deletionSpeed={40}
+                  repeat={Infinity}
+                  className="text-primary transition-opacity duration-500"
+                />
               </h1>
-              <p className="text-xl md:text-2xl text-muted-foreground">
-                Full Stack Developer
+
+              <p className="text-xl md:text-2xl text-muted-foreground mt-2">
+                <TypeAnimation
+                  sequence={[1000, "Full Stack Developer", 2000]}
+                  speed={55}
+                  deletionSpeed={35}
+                  repeat={Infinity}
+                  wrapper="span"
+                  className="transition-opacity duration-700"
+                />
               </p>
             </div>
 
