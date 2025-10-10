@@ -90,7 +90,7 @@ const HeroSection = () => {
               <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-soft animate-float">
                 <img
                   src={profileImage}
-                  alt="Navin Mishra - Full Stack & AI Developer"
+                  alt="Navin Mishra - Full Stack Developer"
                   className="w-full h-full object-cover"
                 />
               </div>

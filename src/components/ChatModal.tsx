@@ -74,7 +74,7 @@ const ChatModal = ({ isOpen, onClose }: ChatModalProps) => {
       input.includes("work") ||
       input.includes("hire")
     ) {
-      return "navin is available for freelance projects! He specializes in React, Next.js, TypeScript, and AI development. Feel free to discuss your project requirements through the contact form.";
+      return "navin is available for freelance or full-time projects! He specializes in Nodejs, Nestjs, React, Next.js, TypeScript, and more. Feel free to discuss your project requirements through the contact form.";
     }
 
     if (
@@ -82,11 +82,11 @@ const ChatModal = ({ isOpen, onClose }: ChatModalProps) => {
       input.includes("technology") ||
       input.includes("tech")
     ) {
-      return "navin is proficient in React, Next.js, TypeScript, Python, AI Development, Node.js, MongoDB, PostgreSQL, and Tailwind CSS. Check out the skills section for detailed proficiency levels!";
+      return "navin is proficient in React, Next.js, TypeScript, Node.js, Nestjs, MongoDB, PostgreSQL, GraphQL, REST APIs, Docker, AWS, Git, and more. Check out the skills section for detailed proficiency levels!";
     }
 
     if (input.includes("experience") || input.includes("background")) {
-      return "navin is currently a Leader Student at GIAIC, specializing in AI and computing. He has experience in full-stack development and has worked on various projects including resume builders, blog platforms, and AI assistants.";
+      return "navin is currently a Software Engineer at Ebpearls, specializing in Nodejs, React, Nestjs, Nextjs, PostgreSQL, MongoDB, TypeScript, AWS services, and AI technologies. He has experience in full-stack development and has worked on various projects.";
     }
 
     return "Thanks for your message! For detailed inquiries, please use the contact form below. navin will get back to you personally with a comprehensive response.";
