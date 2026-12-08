@@ -4,10 +4,9 @@ import path from "path";
 import { componentTagger } from "lovable-tagger";
 
 export default defineConfig(({ mode }) => {
-  const base = mode === "development" ? "/" : "/my-profile/";
 
   return {
-    base,
+    base: '/',
     server: {
       host: "::",
       port: 8080,
